@@ -22,3 +22,22 @@
 # virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
 hs_err_pid*
 replay_pid*
+
+# Secrets & environment files (never commit real DB passwords or API keys)
+.env
+.env.*
+!.env.example
+application-local.yml
+application-local.properties
+
+# Private real college/student data imports (never commit real PII)
+*.local.sql
+*.private.csv
+*.private.xlsx
+
+# Frontend build & dependencies
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+
